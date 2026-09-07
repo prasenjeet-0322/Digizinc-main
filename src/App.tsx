@@ -2811,19 +2811,23 @@ function ContactPage() {
               </div>
               <div className="flex items-start gap-4">
                 <MapPin className="text-[#F23030] w-6 h-6 mt-1 shrink-0" strokeWidth={1.5} />
-                <p className="text-[#1E1E21]/80 text-[15px] leading-relaxed max-w-[320px] font-normal">
-                  H. No. 1-98/9/3/32T, Plot No. 50, 4th Floor,<br />
-                  Sai Dham Building, Madhapur,<br />
-                  Hyderabad,<br />
-                  Telangana, 500081, India
-                </p>
+                <a 
+                  href="https://maps.app.goo.gl/NWABAsU8CfrcG1aB7?g_st=ic" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  className="text-[#1E1E21]/80 hover:text-[#1E1E21] transition-colors text-[15px] leading-relaxed max-w-[320px] font-normal block"
+                >
+                  Office no: 605 6th Floor,<br />
+                  110, Saifabad, Khairtabad,<br />
+                  Hyderabad, Telangana 500004
+                </a>
               </div>
             </div>
 
             {/* Google Map */}
             <div className="w-full h-[280px] rounded-xl overflow-hidden bg-transparent shrink-0 border border-[#1E1E21]/10">
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1520.1208456378577!2d78.3836601026069!3d17.44038901884332!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb93e1ef37bceb%3A0xb3cda6912c388013!2sSri%20Sai%20Nithya%20Pride!5e1!3m2!1sen!2sus!4v1787898579015!5m2!1sen!2sus" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3643.5158124898358!2d78.4680458!3d17.406880600000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9793e5a79ae1%3A0x67680cc2e61223e2!2sTaramandal%20Complex!5e1!3m2!1sen!2sin!4v1788773391222!5m2!1sen!2sin" 
                 width="100%" 
                 height="100%" 
                 style={{ border: 0 }} 
