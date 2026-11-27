@@ -2817,9 +2817,9 @@ function ContactPage() {
                   rel="noopener noreferrer" 
                   className="text-[#1E1E21]/80 hover:text-[#1E1E21] transition-colors text-[15px] leading-relaxed max-w-[320px] font-normal block"
                 >
-                  Office no: 605 6th Floor,<br />
-                  110, Saifabad, Khairtabad,<br />
-                  Hyderabad, Telangana 500004
+                  605, 6th Floor, Taramandal Complex,<br />
+                  D. No. 5-9-13 Saifabad,<br />
+                  Hyderabad Telangana 500004 India
                 </a>
               </div>
             </div>
